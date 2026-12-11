@@ -1,8 +1,9 @@
 # El Jefe Tribal singles (CEO 12/11: "you will absolutely include all his new singles we are prepping right now").
 # One entry per single; build_jt.py makes each song page + the "The Singles" list on /el-jefe-tribal.html.
+# A single with no "cover" uses the El Jefe Tribal logo (CEO 12/11).
 # Stories marked DRAFT are awaiting CEO approval (Nobody's Safe story also still awaiting).
 ALL_SINGLES = [
- {"slug": "nobodys-safe", "title": "NOBODY'S SAFE", "folder": "01-NOBODYS-SAFE", "audio": "NOBODYS-SAFE-128.mp3", "dur": 313.8,
+ {"slug": "nobodys-safe", "cover": "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/nobodys-safe-cover-1200.jpg", "title": "NOBODY'S SAFE", "folder": "01-NOBODYS-SAFE", "audio": "NOBODYS-SAFE-128.mp3", "dur": 313.8,
   "seo": "NOBODY'S SAFE is the debut single from El Jefe Tribal (JT) on Howling Moon Music — a ring-bell, chain-snapping callout to every keyboard gangster hiding behind a screen. Listen free.",
   "card": "The debut single &mdash; a ring-bell, chain-snapping callout to every keyboard gangster hiding behind a screen.",
   "vibe": "Hit play. Turn it up. Ring the bell.",

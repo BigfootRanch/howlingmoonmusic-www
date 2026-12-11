@@ -7,7 +7,7 @@ _sys.path.insert(0, W+'/_tools/jt')
 from jt_singles import SINGLES
 JTPHOTO='https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_7308.jpeg'
 COVER='https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/nobodys-safe-cover-1200.jpg'
-COVER_DEFAULT=COVER
+COVER_DEFAULT='https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/el-jefe-tribal-logo-cover-1200.jpg'  # CEO 12/11: singles without their own cover use the El Jefe Tribal logo
 PREV='https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/howls-music/singles/el-jefe-tribal/'
 MAS='/Users/valentina/Music/HOWLING-MOON-MASTERS/FAFO-JT/'
 E_BADGE='<span title="Explicit" aria-label="Explicit" style="display:inline-flex;align-items:center;justify-content:center;width:1.15em;height:1.15em;font-size:.7em;font-weight:800;border:1.5px solid currentColor;border-radius:3px;vertical-align:middle;margin-left:.4em;opacity:.85">E</span>'
