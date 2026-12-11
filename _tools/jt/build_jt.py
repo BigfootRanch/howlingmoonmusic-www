@@ -167,7 +167,7 @@ singles_html=''.join(f'''  <div class="track-card">
 ''' for o in SINGLES)
 ld={"@context":"https://schema.org","@type":"MusicGroup","name":"El Jefe Tribal","alternateName":"JT","url":f"{SITE}/el-jefe-tribal.html","image":JTPHOTO,"genre":["Hip Hop/Rap","Outlaw Country"],"recordLabel":{"@type":"Organization","name":"Howling Moon Music"},
     "track":[{"@type":"MusicRecording","name":o['title'],"url":f"{SITE}/songs/{o['slug']}.html"} for o in SINGLES]+[{"@type":"MusicRecording","name":clean_title(x['h1']),"url":f"{SITE}/songs/{x['slug']}.html"} for x in X]}
-DESC=f"El Jefe Tribal is JT — former bull rider, whiskey-over-gravel voice, zero apologies. New singles {", ".join(o["title"] for o in SINGLES[:-1])} and {SINGLES[-1]["title"]}, plus every Howling Moon song JT is on. Listen free."
+DESC=f"El Jefe Tribal is JT — former bull rider, whiskey-over-gravel voice, zero apologies. New singles {', '.join(o['title'] for o in SINGLES[:-1])} and {SINGLES[-1]['title']}, plus every Howling Moon song JT is on. Listen free."
 art=f'''<!DOCTYPE html>
 <html lang="en">
 <head>
