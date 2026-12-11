@@ -1,18 +1,25 @@
 # El Jefe Tribal singles (CEO 12/11: "you will absolutely include all his new singles we are prepping right now").
 # One entry per single; build_jt.py makes each song page + the "The Singles" list on /el-jefe-tribal.html.
 # A single with no "cover" uses the El Jefe Tribal logo (CEO 12/11).
-# Stories marked DRAFT are awaiting CEO approval (Nobody's Safe story also still awaiting).
+# All 4 published stories are the CEO's own words (12/11).
 ALL_SINGLES = [
  {"slug": "nobodys-safe", "cover": "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/nobodys-safe-cover-1200.jpg", "title": "NOBODY'S SAFE", "folder": "01-NOBODYS-SAFE", "audio": "NOBODYS-SAFE-128.mp3", "dur": 313.8,
   "seo": "NOBODY'S SAFE is the debut single from El Jefe Tribal (JT) on Howling Moon Music — a ring-bell, chain-snapping callout to every keyboard gangster hiding behind a screen. Listen free.",
   "card": "The debut single &mdash; a ring-bell, chain-snapping callout to every keyboard gangster hiding behind a screen.",
   "vibe": "Hit play. Turn it up. Ring the bell.",
-  "story": ["They screenshot him. They circulated it.",
-   "They spent whole days investigating a man they&rsquo;d never say one word to in person.",
-   "So he quit turning the other cheek.",
-   "NOBODY&rsquo;S SAFE is JT&rsquo;s first single as El Jefe Tribal &mdash; a former bull rider with a voice like whiskey poured over gravel, standing in the middle of the ring and calling out every keyboard gangster who ever hid behind a screen.",
-   "No apologies. No explanations. Just one demand, said loud enough to rattle the chains:",
-   "<em>You WILL acknowledge me.</em>"]},
+  "story": ["“NOBODY'S SAFE” is an uncensored, high-octane, zero-fucks-given anthem for anyone who's absolutely fucking had it with keyboard gangsters, self-appointed detectives, professional victims, gossip addicts, and the spineless culture of internet bullshit.",
+   "Everybody's a badass behind a keyboard. Everybody's a detective with a screenshot. Everybody's a fucking saint when they're telling their own version of the story.",
+   'El Jefe Tribal turns years of suppressed anger into an explosive, old-school fight anthem that obliterates political correctness, fake righteousness, manufactured narratives, and keyboard courage.',
+   '<strong>Are you offended? GOOD.</strong>',
+   "You know what's highly fucking offensive? The pain people inflict on others and then expect them to remain silent about it. The hypocrisy of demanding sensitivity, compassion, and respect after showing absolutely none.",
+   "It is not my fucking responsibility to make you comfortable with the pain you've caused me. It is not my job to protect your fragile ego, provide you with a safe space, or censor my artistic expression to preserve your self-righteous image.",
+   "There's a difference between being offended and being held accountable. Sometimes the truth is a real motherfucker.",
+   "So quit clutching your pearls. Don't be such a fucking snowflake. If a song hurts your delicate little feelings, there's a skip button. Use it.",
+   'Take a fucking screenshot. Save it. Circulate it. Start another group chat. Play it on repeat.',
+   '<strong>Thanks for the free publicity, motherfuckers.</strong>',
+   'The microphone is on. The filter is off. The bass is up. Political correctness can go fuck itself.',
+   'Welcome to El Jefe Tribal.',
+   "<strong>NOBODY'S SAFE. FAFO.</strong>"]},
  {"slug": "lies-lies-lies", "title": "LIES LIES LIES", "folder": "02-LIES-LIES-LIES", "cover": "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/lies-lies-lies-cover-1200.jpg", "audio": "LIES-LIES-LIES-128.mp3", "dur": 247.1,
   "seo": "LIES LIES LIES by El Jefe Tribal (JT) on Howling Moon Music — a sweet, sinister flute, a bass drop, and a chorus for every bullshit king in disguise. Listen free.",
   "card": "A sweet, sinister flute, a bass drop, and a crown that&rsquo;s about to fall.",
