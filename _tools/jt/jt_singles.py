@@ -41,10 +41,9 @@ ALL_SINGLES = [
   "seo": "TWINKLE TWINKLE LITTLE BITCH by El Jefe Tribal (JT) on Howling Moon Music — a nursery rhyme with brass knuckles for the one who keeps stalking his shit. Listen free.",
   "card": "A nursery rhyme with brass knuckles for the one who keeps stalking his shit.",
   "vibe": "Hit play. Turn it up. Fuck around and find out.",
-  "story": ["DRAFT",
-   "A nursery rhyme with brass knuckles.",
-   "TWINKLE TWINKLE LITTLE BITCH is El Jefe Tribal&rsquo;s message to the one who keeps watching, keeps stalking, keeps talking &mdash; and was never built for smoke like this.",
-   "<em>Take my name off your lips.</em>"]},
+  "story": ['El Jefe Tribal takes a familiar childhood nursery rhyme and twists it into an unapologetic middle finger to the culture of online harassment, unsolicited opinions, and manufactured drama.',
+   'Dark humor. Savage sarcasm. Zero apologies.',
+   'Consider it a little lullaby for the haters — and a musical invitation to go fuck off.']},
 ]
 
 SINGLES = [o for o in ALL_SINGLES if not o.get("hold")]   # held songs are not built or listed
