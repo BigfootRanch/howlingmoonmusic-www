@@ -96,6 +96,21 @@ test("line item names the song's own artist (El Jefe Tribal single) and the labe
   assert.equal(mixed.name, "Your 3 songs — Howling Moon Music");
 });
 
+test("all five El Jefe Tribal singles are buyable: own artist on the receipt, paid file from the private masters bucket", () => {
+  const jt = {
+    "nobodys-safe": "NOBODYS-SAFE", "lies-lies-lies": "LIES-LIES-LIES", "pussy-pussy-pussy-juice": "PUSSY-PUSSY-PUSSY-JUICE",
+    "liabetes": "LIABETES", "twinkle-twinkle-little-bitch": "TWINKLE-TWINKLE-LITTLE-BITCH",
+  };
+  for (const [id, file] of Object.entries(jt)) {
+    assert.ok(CATALOG_BY_ID[id], `${id} missing from catalog`);
+    assert.equal(CATALOG_BY_ID[id].artist, "El Jefe Tribal");
+    assert.equal(masterPathFor(CATALOG_BY_ID[id].url), `singles/el-jefe-tribal/${file}-320.mp3`);
+    const li = lineItemFor({ kind: "song", tier: 1, ids: [id] });
+    assert.equal(li.description, "Instant song download — El Jefe Tribal · yours to keep");
+  }
+  assert.ok(validateOrder({ kind: "bundle", tier: 5, song_ids: Object.keys(jt), source: "site" }));
+});
+
 test("checkout form: price, success url, metadata", () => {
   const o = validateOrder({ kind: "bundle", tier: 10, song_ids: ids.slice(0, 10), source: "puppyfm" });
   assert.ok(o.ok);
