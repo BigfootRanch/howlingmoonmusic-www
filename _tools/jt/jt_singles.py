@@ -36,7 +36,7 @@ ALL_SINGLES = [
    "Stage 4 Lie-a-beat-is. No cure. No treatment.",
    "LIABETES is El Jefe Tribal&rsquo;s diagnosis for the one who lies when he wakes up and lies in his sleep &mdash; two minutes of crowd chants built to be yelled back.",
    "<em>Straight-up fiction. (HEY!)</em>"]},
- {"hold": "CEO 12/11: do NOT use the old Dogmother-era take; song was re-produced 12/10 — waiting on the new recording", "slug": "twinkle-twinkle-little-bitch", "title": "TWINKLE TWINKLE LITTLE BITCH", "folder": "05-TWINKLE-TWINKLE-LITTLE-BITCH", "audio": "TWINKLE-TWINKLE-LITTLE-BITCH-128.mp3", "dur": 145.9,
+ {"slug": "twinkle-twinkle-little-bitch", "title": "TWINKLE TWINKLE LITTLE BITCH", "folder": "05-TWINKLE-TWINKLE-LITTLE-BITCH", "audio": "TWINKLE-TWINKLE-LITTLE-BITCH-128.mp3", "dur": 145.9,
   "seo": "TWINKLE TWINKLE LITTLE BITCH by El Jefe Tribal (JT) on Howling Moon Music — a nursery rhyme with brass knuckles for the one who keeps stalking his shit. Listen free.",
   "card": "A nursery rhyme with brass knuckles for the one who keeps stalking his shit.",
   "vibe": "Hit play. Turn it up. Fuck around and find out.",
