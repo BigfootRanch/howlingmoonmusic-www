@@ -7,6 +7,7 @@ _sys.path.insert(0, W+'/_tools/jt')
 from jt_singles import SINGLES
 JTPHOTO='https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_7308.jpeg'
 COVER='https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/nobodys-safe-cover-1200.jpg'
+COVER_DEFAULT=COVER
 PREV='https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/howls-music/singles/el-jefe-tribal/'
 MAS='/Users/valentina/Music/HOWLING-MOON-MASTERS/FAFO-JT/'
 E_BADGE='<span title="Explicit" aria-label="Explicit" style="display:inline-flex;align-items:center;justify-content:center;width:1.15em;height:1.15em;font-size:.7em;font-weight:800;border:1.5px solid currentColor;border-radius:3px;vertical-align:middle;margin-left:.4em;opacity:.85">E</span>'
@@ -31,6 +32,7 @@ def sub(pat,rep,s,count=1,flags=re.S):
 T_GHOST=open(W+'/songs/ghost-wanted-dead-or-alive.html').read()
 
 def build_song(S):
+    COVER=S.get('cover', COVER_DEFAULT)
     SLUG=S['slug']; TITLE=S['title']; T=TH(TITLE); AUD=PREV+S['audio']; SEO=S['seo']
     STORY=[p for p in S['story'] if p!='DRAFT']
     secs=round(S['dur']); ISO=f"PT{secs//60}M{secs%60}S"
@@ -153,7 +155,7 @@ def short(d):
     d=html.unescape(d or ''); d=re.split(r'(?<=[.!?])\s',d)[0]; return html.escape(d)
 feat=''.join(card(f'{i+1:02d}',x['slug'],html.escape(clean_title(x['h1'])),'From <strong>'+html.escape(re.sub('<[^>]+>','',x['album']))+'</strong> &mdash; '+short(x['desc']),x['audio']) for i,x in enumerate(X))
 singles_html=''.join(f'''  <div class="track-card">
-    <div class="track-top"><a class="jt-thumb" href="/songs/{o['slug']}.html" aria-label="{TH(o['title'])} song page"><img src="{COVER}" alt="{TH(o['title'])} cover" loading="lazy"></a>
+    <div class="track-top"><a class="jt-thumb" href="/songs/{o['slug']}.html" aria-label="{TH(o['title'])} song page"><img src="{o.get('cover', COVER_DEFAULT)}" alt="{TH(o['title'])} cover" loading="lazy"></a>
       <div class="track-info">
         <div class="track-title"><a href="/songs/{o['slug']}.html">{TH(o['title'])}</a>{E_BADGE}</div>
         <p class="track-desc">{o['card']}</p>
@@ -165,7 +167,7 @@ singles_html=''.join(f'''  <div class="track-card">
 ''' for o in SINGLES)
 ld={"@context":"https://schema.org","@type":"MusicGroup","name":"El Jefe Tribal","alternateName":"JT","url":f"{SITE}/el-jefe-tribal.html","image":JTPHOTO,"genre":["Hip Hop/Rap","Outlaw Country"],"recordLabel":{"@type":"Organization","name":"Howling Moon Music"},
     "track":[{"@type":"MusicRecording","name":o['title'],"url":f"{SITE}/songs/{o['slug']}.html"} for o in SINGLES]+[{"@type":"MusicRecording","name":clean_title(x['h1']),"url":f"{SITE}/songs/{x['slug']}.html"} for x in X]}
-DESC="El Jefe Tribal is JT — former bull rider, whiskey-over-gravel voice, zero apologies. New singles NOBODY'S SAFE, LIES LIES LIES, PUSSY PUSSY PUSSY JUICE, LIABETES and TWINKLE TWINKLE LITTLE BITCH, plus every Howling Moon song JT is on. Listen free."
+DESC=f"El Jefe Tribal is JT — former bull rider, whiskey-over-gravel voice, zero apologies. New singles {", ".join(o["title"] for o in SINGLES[:-1])} and {SINGLES[-1]["title"]}, plus every Howling Moon song JT is on. Listen free."
 art=f'''<!DOCTYPE html>
 <html lang="en">
 <head>

@@ -104,11 +104,9 @@ export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "zero-rips-left", title: "ZERO RIPS LEFT", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/zero-rips-left.mp3" },
   // 2026-12-11: El Jefe Tribal (JT) debut single — scrubbed + stamped 320k master.
   { id: "nobodys-safe", title: "NOBODY'S SAFE", artist: "El Jefe Tribal", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/NOBODYS-SAFE-320.mp3" },
-  // 2026-12-11: El Jefe Tribal singles 2-5 (CEO: include all his new singles) — scrubbed + stamped 320k masters, private music-masters.
+  // 2026-12-11: El Jefe Tribal singles (CEO: include all his new singles; Liabetes + Twinkle HELD 12/11) — scrubbed + stamped 320k masters, private music-masters.
   { id: "lies-lies-lies", title: "LIES LIES LIES", artist: "El Jefe Tribal", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/LIES-LIES-LIES-320.mp3" },
   { id: "pussy-pussy-pussy-juice", title: "PUSSY PUSSY PUSSY JUICE", artist: "El Jefe Tribal", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/PUSSY-PUSSY-PUSSY-JUICE-320.mp3" },
-  { id: "liabetes", title: "LIABETES", artist: "El Jefe Tribal", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/LIABETES-320.mp3" },
-  { id: "twinkle-twinkle-little-bitch", title: "TWINKLE TWINKLE LITTLE BITCH", artist: "El Jefe Tribal", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/TWINKLE-TWINKLE-LITTLE-BITCH-320.mp3" },
 ];
 
 // The PuppySongs | PuppyFM (14 + 3 added 2026-10-03) — listed first in the picker under their own heading (and alone with ?pack=puppy).

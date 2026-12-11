@@ -1,7 +1,7 @@
 # El Jefe Tribal singles (CEO 12/11: "you will absolutely include all his new singles we are prepping right now").
 # One entry per single; build_jt.py makes each song page + the "The Singles" list on /el-jefe-tribal.html.
 # Stories marked DRAFT are awaiting CEO approval (Nobody's Safe story also still awaiting).
-SINGLES = [
+ALL_SINGLES = [
  {"slug": "nobodys-safe", "title": "NOBODY'S SAFE", "folder": "01-NOBODYS-SAFE", "audio": "NOBODYS-SAFE-128.mp3", "dur": 313.8,
   "seo": "NOBODY'S SAFE is the debut single from El Jefe Tribal (JT) on Howling Moon Music — a ring-bell, chain-snapping callout to every keyboard gangster hiding behind a screen. Listen free.",
   "card": "The debut single &mdash; a ring-bell, chain-snapping callout to every keyboard gangster hiding behind a screen.",
@@ -12,7 +12,7 @@ SINGLES = [
    "NOBODY&rsquo;S SAFE is JT&rsquo;s first single as El Jefe Tribal &mdash; a former bull rider with a voice like whiskey poured over gravel, standing in the middle of the ring and calling out every keyboard gangster who ever hid behind a screen.",
    "No apologies. No explanations. Just one demand, said loud enough to rattle the chains:",
    "<em>You WILL acknowledge me.</em>"]},
- {"slug": "lies-lies-lies", "title": "LIES LIES LIES", "folder": "02-LIES-LIES-LIES", "audio": "LIES-LIES-LIES-128.mp3", "dur": 247.1,
+ {"slug": "lies-lies-lies", "title": "LIES LIES LIES", "folder": "02-LIES-LIES-LIES", "cover": "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/lies-lies-lies-cover-1200.jpg", "audio": "LIES-LIES-LIES-128.mp3", "dur": 247.1,
   "seo": "LIES LIES LIES by El Jefe Tribal (JT) on Howling Moon Music — a sweet, sinister flute, a bass drop, and a chorus for every bullshit king in disguise. Listen free.",
   "card": "A sweet, sinister flute, a bass drop, and a crown that&rsquo;s about to fall.",
   "vibe": "Hit play. Turn it up. Watch the crown fall.",
@@ -28,7 +28,7 @@ SINGLES = [
    "Same old game. Same old excuse.",
    "PUSSY PUSSY PUSSY JUICE is a brand-new El Jefe Tribal track &mdash; heavy bass, a gangsta bounce and old-school rap aimed at the small-town legend who built a throne on lies.",
    "One chant. You won&rsquo;t get it out of your head."]},
- {"slug": "liabetes", "title": "LIABETES", "folder": "04-LIABETES", "audio": "LIABETES-128.mp3", "dur": 122.2,
+ {"hold": "CEO 12/11: unsure about Liabetes right now", "slug": "liabetes", "title": "LIABETES", "folder": "04-LIABETES", "audio": "LIABETES-128.mp3", "dur": 122.2,
   "seo": "LIABETES by El Jefe Tribal (JT) on Howling Moon Music — Stage 4 Lie-a-beat-is: no cure, no treatment, just a crowd chant for the liar who lies in his sleep. Listen free.",
   "card": "Stage 4 Lie-a-beat-is. No cure. No treatment. A crowd chant in two minutes flat.",
   "vibe": "Hit play. Turn it up. Yell HEY!",
@@ -36,7 +36,7 @@ SINGLES = [
    "Stage 4 Lie-a-beat-is. No cure. No treatment.",
    "LIABETES is El Jefe Tribal&rsquo;s diagnosis for the one who lies when he wakes up and lies in his sleep &mdash; two minutes of crowd chants built to be yelled back.",
    "<em>Straight-up fiction. (HEY!)</em>"]},
- {"slug": "twinkle-twinkle-little-bitch", "title": "TWINKLE TWINKLE LITTLE BITCH", "folder": "05-TWINKLE-TWINKLE-LITTLE-BITCH", "audio": "TWINKLE-TWINKLE-LITTLE-BITCH-128.mp3", "dur": 145.9,
+ {"hold": "CEO 12/11: do NOT use the old Dogmother-era take; song was re-produced 12/10 — waiting on the new recording", "slug": "twinkle-twinkle-little-bitch", "title": "TWINKLE TWINKLE LITTLE BITCH", "folder": "05-TWINKLE-TWINKLE-LITTLE-BITCH", "audio": "TWINKLE-TWINKLE-LITTLE-BITCH-128.mp3", "dur": 145.9,
   "seo": "TWINKLE TWINKLE LITTLE BITCH by El Jefe Tribal (JT) on Howling Moon Music — a nursery rhyme with brass knuckles for the one who keeps stalking his shit. Listen free.",
   "card": "A nursery rhyme with brass knuckles for the one who keeps stalking his shit.",
   "vibe": "Hit play. Turn it up. Fuck around and find out.",
@@ -45,3 +45,5 @@ SINGLES = [
    "TWINKLE TWINKLE LITTLE BITCH is El Jefe Tribal&rsquo;s message to the one who keeps watching, keeps stalking, keeps talking &mdash; and was never built for smoke like this.",
    "<em>Take my name off your lips.</em>"]},
 ]
+
+SINGLES = [o for o in ALL_SINGLES if not o.get("hold")]   # held songs are not built or listed
