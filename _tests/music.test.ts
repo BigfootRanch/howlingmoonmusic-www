@@ -87,6 +87,15 @@ test("Stripe line item names what is being bought", () => {
   assert.equal(one.name, CATALOG_BY_ID[ids[5]].title);
 });
 
+test("line item names the song's own artist (El Jefe Tribal single) and the label on a mixed bundle", () => {
+  const jt = lineItemFor({ kind: "song", tier: 1, ids: ["nobodys-safe"] });
+  assert.equal(jt.description, "Instant song download — El Jefe Tribal · yours to keep");
+  const dm = lineItemFor({ kind: "song", tier: 1, ids: ["smoke-me"] });
+  assert.equal(dm.description, "Instant song download — The DogMother · yours to keep");
+  const mixed = lineItemFor({ kind: "bundle", tier: 3, ids: ["nobodys-safe", "smoke-me", "rodeo-cowboy"] });
+  assert.equal(mixed.name, "Your 3 songs — Howling Moon Music");
+});
+
 test("checkout form: price, success url, metadata", () => {
   const o = validateOrder({ kind: "bundle", tier: 10, song_ids: ids.slice(0, 10), source: "puppyfm" });
   assert.ok(o.ok);

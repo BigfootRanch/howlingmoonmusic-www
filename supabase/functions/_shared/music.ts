@@ -6,6 +6,7 @@ import { MUSIC_CATALOG, type CatalogSong } from "./music-catalog.ts";
 import { MUSIC_CURATED, type CuratedProduct, type CuratedSong } from "./music-curated.ts";
 
 export const ARTIST = "The DogMother";
+export const LABEL = "Howling Moon Music"; // named on a bundle that mixes artists
 export const SITE = "https://www.howlingmoonmusic.com";
 export const ALLOWED_ORIGINS = [
   "https://www.howlingmoonmusic.com",
@@ -89,14 +90,16 @@ export function safeReturnUrl(raw: unknown): string {
 /** Human line item: what the buyer sees on the Stripe Checkout page. */
 export function lineItemFor(order: { kind: string; tier: number; ids: string[] }, catalog = CATALOG_BY_ID) {
   const titles = order.ids.map((id) => catalog[id].title.toUpperCase());
+  const artists = [...new Set(order.ids.map((id) => catalog[id].artist || ARTIST))];
+  const who = artists.length === 1 ? artists[0] : LABEL;
   if (order.kind === "song") {
     return {
       name: titles[0],
-      description: "Instant song download — " + ARTIST + " · yours to keep",
+      description: "Instant song download — " + who + " · yours to keep",
     };
   }
   return {
-    name: "Your " + order.tier + " songs — " + ARTIST,
+    name: "Your " + order.tier + " songs — " + who,
     description: titles.join(" · "),
   };
 }

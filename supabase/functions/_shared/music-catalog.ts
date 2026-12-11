@@ -6,7 +6,8 @@
 // catalog minus the 6 hoisted duplicates), each url = the exact recording that page served.
 // ROCK A BYE BABY: the old audio/rock-a-bye-baby.mp3 returned 400 (missing) -> repointed to the v55 album master.
 // id = the song page slug (songs/<id>.html). Titles are ALL CAPS (brand law).
-export interface CatalogSong { id: string; title: string; url: string }
+// artist: optional — omitted = The DogMother. Set it for songs released under another Howling Moon artist (2026-12-11: El Jefe Tribal).
+export interface CatalogSong { id: string; title: string; url: string; artist?: string }
 
 export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "will-you-be-my-friend", title: "WILL YOU BE MY FRIEND", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/WILL%20YOU%20BE%20MY%20FRIEND.wav" },
@@ -101,6 +102,8 @@ export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "woke-up-laughing", title: "WOKE UP LAUGHING", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Woke%20Up%20Laughing%20(1).mp3" },
   { id: "world-melts-away", title: "WORLD MELTS AWAY", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/WORLD%20MELTS%20AWAY.mp3" },
   { id: "zero-rips-left", title: "ZERO RIPS LEFT", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/zero-rips-left.mp3" },
+  // 2026-12-11: El Jefe Tribal (JT) debut single — scrubbed + stamped 320k master.
+  { id: "nobodys-safe", title: "NOBODY'S SAFE", artist: "El Jefe Tribal", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/singles/el-jefe-tribal/NOBODYS-SAFE-320.mp3" },
 ];
 
 // The PuppySongs | PuppyFM (14 + 3 added 2026-10-03) — listed first in the picker under their own heading (and alone with ?pack=puppy).
