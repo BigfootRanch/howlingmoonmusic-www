@@ -154,7 +154,7 @@ window.__mxCfg = window.__mxCfg || {
     var path = location.pathname;
     if (el.id === 'songAudio' && /\/songs\//.test(path)) {
       var slug = path.split('/').pop().replace('.html',''), t = document.querySelector('.song-title');
-      return { media_id: slug, song_slug: slug, title: (t ? t.textContent.trim() : slug).slice(0,200), source: 'song_page' };
+      return { media_id: slug, song_slug: slug, title: (t ? cleanTitle(t) : slug).slice(0,200), source: 'song_page' };
     }
     if (el.id === 'radioAudio' && typeof window.getCurrentSong === 'function') {
       var s = window.getCurrentSong();
@@ -171,9 +171,27 @@ window.__mxCfg = window.__mxCfg || {
       var title = (b.getAttribute('data-title') || (b.getAttribute('aria-label') || '').replace(/^(play|pause)\s+/i,'') || (a ? a.textContent : '')).trim();
       if (title || sl) return { title: (title || sl).slice(0,200), media_id: sl || null, song_slug: sl, source: 'site_list' };
     }
+    // plain <audio>/<video> inside a track card that links to its song page (artist + album pages):
+    // name the play after that song, not the file name
+    var card = el.closest && el.closest('.track-card') ? el.parentElement : null, link = null;
+    for (var up = 0; card && up < 5 && !link; up++, card = card.parentElement) {
+      if (card === document.body) break;
+      if (card.querySelectorAll('audio,video').length > 1) break; // reached the whole list, not one card
+      link = card.querySelector('a[href*="/songs/"]:not(.jt-thumb)') || card.querySelector('a[href*="/songs/"]');
+    }
+    if (link) {
+      var sl2 = link.getAttribute('href').split('/').pop().split('?')[0].replace('.html','');
+      var tt = cleanTitle(link) || link.getAttribute('aria-label') || sl2;
+      return { title: tt.slice(0,200), media_id: sl2, song_slug: sl2 };
+    }
     return null;
   }
 };
+// title text without child badges (e.g. the "E" explicit mark)
+function cleanTitle(node){
+  try { var c = node.cloneNode(true); var b = c.querySelectorAll('span,sup,small,img,svg'); for (var i=0;i<b.length;i++) b[i].parentNode.removeChild(b[i]); return c.textContent.replace(/\s+/g,' ').trim(); }
+  catch(e){ return (node.textContent||'').trim(); }
+}
 
 /* ---- media listen/watch stats (first-party, v3 2026-10-14) ----
    One row per listen / watch: start, end, seconds actually played, how it ended
