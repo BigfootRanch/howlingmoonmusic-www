@@ -40,11 +40,6 @@
     .dm-other i{display:block;color:#1afff0;font-style:normal;letter-spacing:.12em;margin:.2rem 0 .5rem}
     .dm-other span{color:#1afff0;font-weight:700}
     @media(max-width:760px){.dm-bio{grid-template-columns:1fr}.dm-other{flex-direction:column;text-align:center}}
-    .dm-banner{padding-top:var(--nav-h);background:#0d0a08;text-align:center}
-    .dm-banner__img{display:block;width:100%;height:auto}
-    .dm-banner__cta{padding:1.6rem 1rem 2.2rem}
-    .dm-banner__views{margin-top:1rem;font-size:.9rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:#ff2d7b;text-shadow:0 0 20px rgba(255,45,123,.5),0 0 40px rgba(255,45,123,.2)}
-    .dm-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
 </head>
 <body>
@@ -73,13 +68,52 @@
   <button class="close-btn" onclick="closeMob()">Close</button>
 </div>
 
-<!-- CEO 12/16/2026: "the dogmother updated youtube banner (also put it on thedogmother landing page for valentina artist page)". Banner replaces the photo slideshow hero (slideshow is in git history). -->
-<section class="dm-banner">
-  <h1 class="dm-sr">THE DOGMOTHER — Valentina Talor</h1>
-  <img class="dm-banner__img" src="/media/the-dogmother/the-dogmother-banner-1280.jpg" srcset="/media/the-dogmother/the-dogmother-banner-1280.jpg 1280w, /media/the-dogmother/the-dogmother-banner-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Valentina, The Dogmother. Never promised to be predictable." fetchpriority="high">
-  <div class="dm-banner__cta">
+<section class="hero">
+  <div class="hero__montage" id="montage">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0180.jpeg" class="active" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0199.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0184.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_2937.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_1314.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0201.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0205.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_2930.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0210.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0211.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0213.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_1319.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_0138.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_9560.jpeg" alt="">
+    <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/photos/gallery/IMG_8824.jpeg" alt="">
+  </div>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <h1>THE DOGMOTHER</h1>
+    <p class="hero__tagline">Southwest Country Soul</p>
+    <div class="hero__signature-wrap">
+      <span class="hero__signature">Valentina Talor</span>
+      <!-- Lip print kiss mark — custom SVG, not an emoji -->
+      <svg class="hero__lip-print" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 52c-2-3-8-8-14-14C10 30 4 22 4 16 4 7 10 2 18 2c5 0 9 2 12 6l2 3 2-3c3-4 7-6 12-6 8 0 14 5 14 14 0 6-6 14-14 22C40 44 34 49 32 52z" fill="#ff2d7b" opacity="0.9"/>
+        <path d="M32 48c-1.5-2.5-6-7-11-12C14 29 9 22 9 17c0-7 4.5-11 10.5-11 4 0 7 1.5 10 5l2.5 3.5 2.5-3.5c3-3.5 6-5 10-5C50.5 6 55 10 55 17c0 5-5 12-12 19-5 5-9.5 9.5-11 12z" fill="#d4175f" opacity="0.7"/>
+        <ellipse cx="22" cy="20" rx="6" ry="8" fill="#ff5a9e" opacity="0.4"/>
+        <ellipse cx="42" cy="20" rx="6" ry="8" fill="#ff5a9e" opacity="0.4"/>
+        <path d="M26 30c2 3 4 4 6 4s4-1 6-4" stroke="#d4175f" stroke-width="1.5" fill="none" opacity="0.5"/>
+      </svg>
+      <!-- Sparkle particles -->
+      <div class="hero__sparkles">
+        <div class="hero__sparkle" style="top:10%;left:5%;--dur:1.8s;--delay:0s"></div>
+        <div class="hero__sparkle" style="top:70%;left:15%;--dur:2.2s;--delay:0.4s"></div>
+        <div class="hero__sparkle" style="top:20%;left:30%;--dur:1.5s;--delay:0.8s"></div>
+        <div class="hero__sparkle" style="top:80%;left:50%;--dur:2.5s;--delay:0.2s"></div>
+        <div class="hero__sparkle" style="top:15%;left:65%;--dur:1.9s;--delay:1.1s"></div>
+        <div class="hero__sparkle" style="top:60%;left:80%;--dur:2.1s;--delay:0.6s"></div>
+        <div class="hero__sparkle" style="top:40%;left:92%;--dur:1.7s;--delay:1.4s"></div>
+        <div class="hero__sparkle" style="top:5%;left:48%;--dur:2.8s;--delay:0.9s"></div>
+      </div>
+    </div>
     <a href="#albums" class="hero__cta">&#9835; Explore the Music</a>
-    <div class="dm-banner__views">3.77M+ Views Across All Platforms</div>
+    <div style="margin-top:1rem;font-size:0.9rem;letter-spacing:0.15em;text-transform:uppercase;font-weight:600;color:#ff2d7b;text-shadow:0 0 20px rgba(255,45,123,.5),0 0 40px rgba(255,45,123,.2);">3.77M+ Views Across All Platforms</div>
   </div>
 </section>
 
