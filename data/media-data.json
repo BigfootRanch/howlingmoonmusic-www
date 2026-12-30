@@ -123,16 +123,6 @@
     "media_notes": null
   },
   {
-    "title": "Crack the Sky",
-    "slug": "crack-the-sky",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-cowboy-hat-red-lips.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "Crackhead Queen",
     "slug": "crackhead-queen",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/crackhead-queen-pic.jpg",
@@ -246,16 +236,6 @@
     "media_notes": "TikTok @thedogmothermusic: 29.5K"
   },
   {
-    "title": "Endless Summer",
-    "slug": "endless-summer",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/beach-generic-07.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "Favorite Mistake",
     "slug": "favorite-mistake",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-double-exposure-desert-2.jpg",
@@ -269,16 +249,6 @@
     "title": "Fields of Gold",
     "slug": "fields-of-gold",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/fields-of-gold-cottonwoods.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
-    "title": "Fire from Heaven",
-    "slug": "fire-from-heaven",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-guitar-coast-dog.jpg",
     "youtube_video_url": null,
     "youtube_shorts_urls": [],
     "has_video": false,
@@ -551,16 +521,6 @@
     "media_notes": null
   },
   {
-    "title": "Looking for My Swagger",
-    "slug": "looking-for-my-swagger",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-cowboy-hat-red-lips.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "Lost in Santa Fe",
     "slug": "lost-in-santa-fe",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/lost-in-santa-fe.jpg",
@@ -729,16 +689,6 @@
     "photo_urls": [
       "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/video/only-gift-i-need.mp4"
     ],
-    "media_notes": null
-  },
-  {
-    "title": "Paper Soldier",
-    "slug": "paper-soldier",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-bw-red-lips-closeup.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
     "media_notes": null
   },
   {
@@ -1040,16 +990,6 @@
     "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/tattoo-in-albuquerque.mp3"
   },
   {
-    "title": "Tear Drops in My Coffee",
-    "slug": "tear-drops-in-my-coffee",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-hat-under-trees.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "The Only Gift I Need",
     "slug": "the-only-gift-i-need",
     "artwork_url": "https://img.youtube.com/vi/8x9o3eC990A/maxresdefault.jpg",
@@ -1111,16 +1051,6 @@
     "media_notes": "3 self-hosted videos (not on YouTube). Ready for TikTok/YouTube upload."
   },
   {
-    "title": "Twinkle",
-    "slug": "twinkle",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-guitar-coast-dog.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "Uncontainable",
     "slug": "uncontainable",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-happy-car-selfie.jpg",
@@ -1160,21 +1090,13 @@
     "media_notes": "BANNED from TikTok. 2 exclusive uncensored videos self-hosted. Watch only at howlingmoonmusic.com."
   },
   {
-    "title": "When You Wake",
-    "slug": "when-you-wake",
-    "artwork_url": "https://img.youtube.com/vi/xWU46OcaQiQ/maxresdefault.jpg",
-    "youtube_video_url": "https://www.youtube.com/watch?v=xWU46OcaQiQ",
-    "youtube_shorts_urls": [],
-    "has_video": true,
-    "photo_urls": [],
-    "media_notes": "From YouTube @TheDogMotherMusic. 0 shorts."
-  },
-  {
     "title": "Woke Up Laughing",
     "slug": "woke-up-laughing",
     "artwork_url": "https://img.youtube.com/vi/epz2krsiwPg/maxresdefault.jpg",
     "youtube_video_url": null,
-    "youtube_shorts_urls": ["https://www.youtube.com/shorts/epz2krsiwPg"],
+    "youtube_shorts_urls": [
+      "https://www.youtube.com/shorts/epz2krsiwPg"
+    ],
     "has_video": true,
     "photo_urls": [],
     "media_notes": "YouTube Short epz2krsiwPg published. TikTok clips: best-30s, hook-15s, teaser-10s."

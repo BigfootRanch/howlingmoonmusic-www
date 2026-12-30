@@ -28,7 +28,7 @@ test("public catalog js matches server catalog and carries no urls", () => {
   const js = readFileSync(new URL("../js/music-catalog.js", import.meta.url), "utf8");
   assert.doesNotMatch(js, /https?:|supabase|\.mp3|\.wav/i);
   const list = JSON.parse(js.slice(js.indexOf("["), js.lastIndexOf("]") + 1));
-  assert.deepEqual(list.map((s: { id: string }) => s.id), ids);
+  assert.deepEqual(list.map((s: { id: string }) => s.id), MUSIC_CATALOG.filter((s) => !s.offSale).map((s) => s.id));
 });
 
 test("pricing: song $1.29, bundles 3/5/10 = $4.99/$6.99/$9.99", () => {
@@ -309,4 +309,13 @@ test("PRIV-01b fallback: stripe_purchases row → classifiable paid session", ()
   assert.equal(sessionFromPurchaseRow({ amount_cents: 0, product_description: "Sleep & Relax Bundle (3 Songs) x1" }), null);
   assert.equal(sessionFromPurchaseRow({ amount_cents: 499, product_description: "Something Else x1" }), null);
   assert.equal(sessionFromPurchaseRow({ amount_cents: 499, payment_status: "unpaid", line_product_ids: ["prod_UFHOhA0uTygDW2"] }), null);
+});
+
+test("a private song cannot be bought, and an earlier buyer still gets the download", () => {
+  for (const id of ["crack-the-sky", "endless-summer", "fire-from-heaven", "looking-for-my-swagger", "paper-soldier", "twinkle", "when-you-wake", "tear-drops-in-my-coffee"]) {
+    assert.equal((validateOrder({ kind: "song", song_ids: [id] }) as { error: string }).error, "unknown_song");
+    assert.equal((validateChoice([id, "spurs", "fleas"], 3) as { error: string }).error, "unknown_song");
+    assert.equal(songsFor([id]).length, 1);
+  }
+  for (const id of ["teardrops-in-my-coffee", "endless-summer-heat", "twinkle-twinkle-little-bitch"]) assert.equal(validateOrder({ kind: "song", song_ids: [id] }).ok, true);
 });

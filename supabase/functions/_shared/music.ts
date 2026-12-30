@@ -59,7 +59,7 @@ export function validateOrder(body: unknown, catalog: Record<string, CatalogSong
   if (!raw || raw.some((x) => typeof x !== "string")) return { ok: false, error: "bad_song_ids" };
   const ids = (raw as string[]).map((x) => x.trim());
   if (new Set(ids).size !== ids.length) return { ok: false, error: "duplicate_songs" };
-  for (const id of ids) if (!has(catalog, id)) return { ok: false, error: "unknown_song" };
+  for (const id of ids) if (!has(catalog, id) || catalog[id].offSale) return { ok: false, error: "unknown_song" };
 
   if (kind === "song") {
     if (ids.length !== 1) return { ok: false, error: "song_needs_exactly_one" };
@@ -230,7 +230,7 @@ export function validateChoice(choose: unknown, tier: number, catalog = CATALOG_
   const ids = (choose as string[]).map((x) => x.trim());
   if (new Set(ids).size !== ids.length) return { ok: false, error: "duplicate_songs" };
   if (ids.length !== tier) return { ok: false, error: "wrong_song_count" };
-  for (const id of ids) if (!has(catalog, id)) return { ok: false, error: "unknown_song" };
+  for (const id of ids) if (!has(catalog, id) || catalog[id].offSale) return { ok: false, error: "unknown_song" };
   return { ok: true, ids };
 }
 

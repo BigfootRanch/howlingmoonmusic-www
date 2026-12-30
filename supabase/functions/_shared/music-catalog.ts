@@ -7,7 +7,8 @@
 // ROCK A BYE BABY: the old audio/rock-a-bye-baby.mp3 returned 400 (missing) -> repointed to the v55 album master.
 // id = the song page slug (songs/<id>.html). Titles are ALL CAPS (brand law).
 // artist: optional — omitted = The DogMother. Set it for songs released under another Howling Moon artist (2026-12-11: El Jefe Tribal).
-export interface CatalogSong { id: string; title: string; url: string; artist?: string }
+// offSale: true = no new orders and not on the public list. The line stays, so anyone who already paid keeps the download.
+export interface CatalogSong { id: string; title: string; url: string; artist?: string; offSale?: boolean }
 
 export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "will-you-be-my-friend", title: "WILL YOU BE MY FRIEND", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/WILL%20YOU%20BE%20MY%20FRIEND.wav" },
@@ -36,7 +37,7 @@ export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "coconut-kiss", title: "COCONUT KISS", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/COCONUT%20KISS%20(MASTER).mp3" },
   { id: "coffee-constellation", title: "COFFEE CONSTELLATION", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/coffee-constellation.mp3" },
   { id: "cotton-candy", title: "COTTON CANDY", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/COTTON%20CANDY%20(1).mp3" },
-  { id: "crack-the-sky", title: "CRACK THE SKY", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Crack%20the%20sky.wav" },
+  { id: "crack-the-sky", title: "CRACK THE SKY", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Crack%20the%20sky.wav" },
   { id: "crackhead-queen", title: "CRACKHEAD QUEEN", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/crackhead-queen.mp3" },
   { id: "daddys-eyes", title: "DADDY'S EYES", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/MUSIC%20ALBUM%20REDLIPSTICK%20%26%20BUSTED%20KNUCKLES%20COLLECTION/DADDY'S%20EYES%20%20(1).wav" },
   { id: "dont-cry-at-my-funeral", title: "DON'T CRY AT MY FUNERAL", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Don_t%20cry%20%20(1).wav" },
@@ -44,10 +45,11 @@ export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "drown-in-the-bottle", title: "DROWN IN THE BOTTLE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Drown%20in%20the%20bottle%20(1).mp3" },
   { id: "drowning-in-my-tears", title: "DROWNING IN MY TEARS", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/NEW%20MEXICO%20SONGS/Untitled%20folder/SAD%20SONGS%20GRIEF%20TEARS/Drowning%20in%20my%20tears%20(Cover).mp3" },
   { id: "enchanted-green-haze", title: "ENCHANTED GREEN HAZE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/NEW%20MEXICO%20SONGS/Enchanted%20Green%20Haze.mp3" },
-  { id: "endless-summer", title: "ENDLESS SUMMER", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Endless%20Summer%20Heat%20(Cover).mp3" },
+  { id: "endless-summer", title: "ENDLESS SUMMER", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Endless%20Summer%20Heat%20(Cover).mp3" },
+  { id: "endless-summer-heat", title: "ENDLESS SUMMER HEAT", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/v55/COCONUT-KISSES/03-ENDLESS-SUMMER-HEAT.mp3" },
   { id: "favorite-mistake", title: "FAVORITE MISTAKE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/MUSIC%20ALBUM%20VILLAIN%202025/Favorite%20Mistake%20.wav" },
   { id: "fields-of-gold", title: "FIELDS OF GOLD", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/MUSIC%20ALBUM%20RAINBOW%202025/Fields%20of%20Gold%20%20.wav" },
-  { id: "fire-from-heaven", title: "FIRE FROM HEAVEN", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Fire%20from%20Heaven.mp3" },
+  { id: "fire-from-heaven", title: "FIRE FROM HEAVEN", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Fire%20from%20Heaven.mp3" },
   { id: "fireflies-and-fireworks", title: "FIREFLIES & FIREWORKS", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/MUSIC%20ALBUM%20RAINBOW%202025/FIREFLYS%20%26%20FIREWORKS%20(1).wav" },
   { id: "floating", title: "FLOATING", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Floating%20(2).mp3" },
   { id: "gaslight-and-glitter", title: "GASLIGHT & GLITTER", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/GASLIGHT%20%26%20GLITTER.mp3" },
@@ -66,7 +68,7 @@ export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "left-my-heart-in-santa-fe", title: "LEFT MY HEART IN SANTA FE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Left%20my%20heart%20in%20Santa%20Fe.mp3" },
   { id: "liar-preacher-man", title: "LIAR, PREACHER MAN", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/LIAR%2C%20PREACHER%20MAN%20(1).mp3" },
   { id: "lightning-strikes", title: "LIGHTNING STRIKES", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/LIGHTNING%20STRIKES%20MY%20HEART.mp3" },
-  { id: "looking-for-my-swagger", title: "LOOKING FOR MY SWAGGER", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Looking%20for%20My%20Swagger%20(Edit)%20(1).mp3" },
+  { id: "looking-for-my-swagger", title: "LOOKING FOR MY SWAGGER", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Looking%20for%20My%20Swagger%20(Edit)%20(1).mp3" },
   { id: "lost-in-santa-fe", title: "LOST IN SANTA FE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Lost%20in%20Santa%20Fe.mp3" },
   { id: "love-me-complicated", title: "LOVE ME COMPLICATED", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Love%20me%20complicated%20(1).mp3" },
   { id: "mangroves-and-moonlight", title: "MANGROVES & MOONLIGHT", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Mangroves%20%26%20Moonlight.mp3" },
@@ -76,7 +78,7 @@ export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "still-obsessed", title: "OBSESSED", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/still-obsessed.mp3" },
   { id: "one-night-with-the-devil", title: "ONE NIGHT WITH THE DEVIL", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/OUTLAW%20WESTERN%20ALBUM/One%20night%20with%20the%20devil%20(1).mp3" },
   { id: "only-gift-i-need", title: "ONLY GIFT I NEED", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/the-only-gift-i-need.mp3" },
-  { id: "paper-soldier", title: "PAPER SOLDIER", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Paper%20Soldier%20(1).mp3" },
+  { id: "paper-soldier", title: "PAPER SOLDIER", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Paper%20Soldier%20(1).mp3" },
   { id: "port-lavaca-paradise", title: "PORT LAVACA PARADISE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/PORT%20LAVACA.mp3" },
   { id: "puff-planet", title: "PUFF PLANET", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/MUSIC%20ALBUM%20RAINBOW%202025/PUFF%20%20planet%20(1).wav" },
   { id: "pussy-juice", title: "PUSSY JUICE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/pussy-juice.mp3" },
@@ -92,13 +94,14 @@ export const MUSIC_CATALOG: CatalogSong[] = [
   { id: "still-the-asshole", title: "STILL THE ASSHOLE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/still-the-asshole.mp3" },
   { id: "tangled", title: "TANGLED", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/TANGLED%20(MASTER).mp3" },
   { id: "tattoo-in-albuquerque", title: "TATTOO IN ALBUQUERQUE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/NEW%20MEXICO%20SONGS/Tattoo.mp3" },
-  { id: "tear-drops-in-my-coffee", title: "TEAR DROPS IN MY COFFEE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Tear%20drops%20in%20my%20coffee.mp3" },
+  { id: "tear-drops-in-my-coffee", title: "TEAR DROPS IN MY COFFEE", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Tear%20drops%20in%20my%20coffee.mp3" },
+  { id: "teardrops-in-my-coffee", title: "TEARDROPS IN MY COFFEE", url: "https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/v55/SONGS-TO-CRY-TO/01-TEARDROPS-IN-MY-COFFEE.mp3" },
   { id: "this-is-shame", title: "THIS IS SHAME", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/MUSIC%20ALBUM%20REDLIPSTICK%20%26%20BUSTED%20KNUCKLES%20COLLECTION/This%20is%20Shame%20(2).wav" },
   { id: "tongue-and-groove", title: "TONGUE & GROOVE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/Tongue%20%26%20Groove.mp3" },
-  { id: "twinkle", title: "TWINKLE TWINKLE LITTLE BITCH (JT)", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/twinkle.mp3" },
+  { id: "twinkle", title: "TWINKLE TWINKLE LITTLE BITCH (JT)", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/twinkle.mp3" },
   { id: "uncontainable", title: "UNCONTAINABLE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Uncontainable%20(1).mp3" },
   { id: "villain", title: "VILLAIN", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/villian-(add-vocal)%20vs1.mp3" },
-  { id: "when-you-wake", title: "WHEN YOU WAKE", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/when-you-wake.mp3" },
+  { id: "when-you-wake", title: "WHEN YOU WAKE", offSale: true, url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/when-you-wake.mp3" },
   { id: "woke-up-laughing", title: "WOKE UP LAUGHING", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/Woke%20Up%20Laughing%20(1).mp3" },
   { id: "world-melts-away", title: "WORLD MELTS AWAY", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/WORLD%20MELTS%20AWAY.mp3" },
   { id: "zero-rips-left", title: "ZERO RIPS LEFT", url: "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/audio/Album%20Collections/BEACH%20VIBES/zero-rips-left.mp3" },
