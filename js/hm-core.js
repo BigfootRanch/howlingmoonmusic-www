@@ -160,7 +160,7 @@ window.__mxCfg = window.__mxCfg || {
       var s = window.getCurrentSong();
       if (s && s.title) return { title: String(s.title).slice(0,200), media_id: s.slug || null, song_slug: s.slug || null, source: 'site_radio' };
     }
-    var src = el.getAttribute('src') || '', cur = el.currentSrc || '';
+    var src = el.getAttribute('data-listen') || el.getAttribute('src') || '', cur = el.currentSrc || '';
     var btns = document.querySelectorAll('[data-src]');
     for (var i = 0; i < btns.length; i++) {
       var b = btns[i], ds = b.getAttribute('data-src');
@@ -219,7 +219,7 @@ function cleanTitle(node){
       return seg.replace(/\.[a-z0-9]{2,4}$/i,'').replace(/^\d+[\s._-]+/,'').replace(/[_-]+/g,' ').replace(/\s+/g,' ').trim(); } catch(e){ return ''; }
   }
   function slugify(s){ return String(s||'').toLowerCase().replace(/'/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120); }
-  function srcOf(el){ return el.currentSrc || el.src || (el.querySelector && el.querySelector('source') && el.querySelector('source').src) || ''; }
+  function srcOf(el){ return (el.getAttribute && el.getAttribute('data-listen')) || el.currentSrc || el.src || (el.querySelector && el.querySelector('source') && el.querySelector('source').src) || ''; }
   function meta(el){
     var m = null;
     try { if (CFG.meta) m = CFG.meta(el); } catch(e){ m = null; }
@@ -327,3 +327,57 @@ function cleanTitle(node){
   window.addEventListener('pagehide', function(){ flushAll('page_closed'); });
   window.__mxState = function(){ return list.map(function(s){ return { id: s.id, title: s.m.title, secs: s.secs, playing: s.playing, closed: s.closed }; }); };
 })(window.__mxCfg);
+
+// ── Whole songs, played in pieces (CEO 12/30/2026: listen to all of it, download only by buying) ──
+// Songs come from /listen/<song>.m3u8. Safari, Chrome and Edge play that by themselves. A browser that cannot
+// (Firefox on a computer, older Chrome) gets the pieces joined here, in the page, and plays them the same way.
+(function(){
+  var P = window.HTMLMediaElement && HTMLMediaElement.prototype;
+  if (!P || P.__hmListen) return; P.__hmListen = 1;
+  var IS = /\/functions\/v1\/listen\/[a-z0-9-]+\.m3u8$/, busy = new WeakMap();
+  function songOf(el){
+    var s = el.getAttribute('src') || '';
+    if (!s && el.querySelector) { var q = el.querySelector('source'); s = q ? q.getAttribute('src') || '' : ''; }
+    return IS.test(s) ? s : '';
+  }
+  // Each piece is made of 188-byte packets; the sound is what is left when their labels are taken off.
+  function sound(buf){
+    var b = new Uint8Array(buf), out = [], pmt = -1, pid = -1, kind = 0;
+    for (var i = 0; i + 188 <= b.length; i += 188) {
+      if (b[i] !== 0x47) continue;
+      var id = (b[i+1] & 31) << 8 | b[i+2], first = b[i+1] & 64, how = b[i+3] >> 4 & 3, at = i + 4;
+      if (how & 2) at += 1 + b[at];
+      if (!(how & 1) || at >= i + 188) continue;
+      if (id === 0 && first) { at += 1 + b[at]; pmt = (b[at+10] & 31) << 8 | b[at+11]; }
+      else if (id === pmt && first) { at += 1 + b[at]; at += 12 + ((b[at+10] & 15) << 8 | b[at+11]); kind = b[at]; pid = (b[at+1] & 31) << 8 | b[at+2]; }
+      else if (id === pid) { if (first) at += 9 + b[at+8]; if (at < i + 188) out.push(b.subarray(at, i + 188)); }
+    }
+    return { kind: kind, parts: out };
+  }
+  function join(url){
+    return fetch(url).then(function(r){ if (!r.ok) throw new Error('listen ' + r.status); return r.text(); }).then(function(t){
+      return Promise.all(t.split('\n').filter(function(x){ return /^https:/.test(x); }).map(function(u){
+        return fetch(u).then(function(r){ if (!r.ok) throw new Error('piece ' + r.status); return r.arrayBuffer(); }).then(sound);
+      }));
+    }).then(function(all){
+      var parts = []; all.forEach(function(p){ parts = parts.concat(p.parts); });
+      return URL.createObjectURL(new Blob(parts, { type: all[0].kind === 15 ? 'audio/aac' : 'audio/mpeg' }));
+    });
+  }
+  function ready(el, url){
+    if (busy.has(el)) return busy.get(el);
+    var p = join(url).then(function(blob){ busy.delete(el); if (songOf(el) !== url) throw new Error('changed'); el.setAttribute('data-listen', url); el.src = blob; },
+      function(e){ busy.delete(el); throw e; });
+    busy.set(el, p); return p;
+  }
+  var can = document.createElement('audio').canPlayType('application/vnd.apple.mpegurl') !== '' && !window.__hmNoListen;
+  if (can) return;
+  var play = P.play;
+  P.play = function(){ var el = this, u = songOf(el); if (!u) return play.call(el); return ready(el, u).then(function(){ return play.call(el); }); };
+  // the built-in player bar calls no script: it fails first, then we step in
+  document.addEventListener('error', function(e){
+    var el = e.target; if (el && el.tagName === 'SOURCE') el = el.parentNode;
+    var u = el && el.tagName === 'AUDIO' ? songOf(el) : ''; if (!u || busy.has(el)) return;
+    ready(el, u).then(function(){ return play.call(el); }).catch(function(){});
+  }, true);
+})();

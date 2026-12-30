@@ -121,7 +121,7 @@
           <span>Hit play. No ads. Just music.</span>
         </span>
       </button>
-      <audio id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/howls-music/I%27m%20Begging%20You.mp3"></audio>
+      <audio controlslist="nodownload" id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/im-begging-you-7bfdf4.m3u8"></audio>
     </div>
   </section>
 
@@ -446,6 +446,6 @@ if (localStorage.getItem('react-' + songSlug + '-fire')) {
 </script>
 <script src="/js/play-tracker.js" defer></script>
 <script src="/js/song-toast.js" defer></script>
-<script src="/js/hm-core.js" defer></script>
+<script src="/js/hm-core.js?v=listen1" defer></script>
 </body>
 </html>

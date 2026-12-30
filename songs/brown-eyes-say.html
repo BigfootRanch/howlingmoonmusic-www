@@ -100,7 +100,7 @@
           <span>Hit play. No ads. Just music.</span>
         </span>
       </button>
-      <audio id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/howls-music/v55/GHOST-WANTED-DEAD-OR-ALIVE/12-BROWN-EYES-SAY.mp3"></audio>
+      <audio controlslist="nodownload" id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/12-brown-eyes-say-aace03.m3u8"></audio>
     </div>
   </section>
 
@@ -431,6 +431,6 @@ if (localStorage.getItem('react-' + songSlug + '-fire')) { var b = document.quer
 </script>
 <script src="/js/play-tracker.js" defer></script>
 <script src="/js/song-toast.js" defer></script>
-<script src="/js/hm-core.js" defer></script>
+<script src="/js/hm-core.js?v=listen1" defer></script>
 </body>
 </html>

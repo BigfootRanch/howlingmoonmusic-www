@@ -8,7 +8,7 @@
     "has_video": false,
     "photo_urls": [],
     "media_notes": null,
-    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/almost-called.mp3"
+    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/almost-called-e0d824.m3u8"
   },
   {
     "title": "Barefoot Beach Beauty",
@@ -19,7 +19,7 @@
     "has_video": false,
     "photo_urls": [],
     "media_notes": null,
-    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/barefoot-beach-beauty.mp3"
+    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/barefoot-beach-beauty-4b13fb.m3u8"
   },
   {
     "title": "Bigfoot Lives Here",
@@ -50,7 +50,7 @@
     "has_video": false,
     "photo_urls": [],
     "media_notes": null,
-    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/breathe.mp3"
+    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/breathe-5084bc.m3u8"
   },
   {
     "title": "Choke on the Wine",
@@ -100,7 +100,7 @@
     "has_video": false,
     "photo_urls": [],
     "media_notes": null,
-    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/coconut-kiss.mp3"
+    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/coconut-kiss-c05848.m3u8"
   },
   {
     "title": "Coffee Constellations",
@@ -606,7 +606,7 @@
     "has_video": false,
     "photo_urls": [],
     "media_notes": null,
-    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/mi-hogar.mp3"
+    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/mi-hogar-3754b6.m3u8"
   },
   {
     "title": "My Bed Ain't Mine",
@@ -987,7 +987,7 @@
       "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/video/tattoo-albuquerque.mp4"
     ],
     "media_notes": null,
-    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/tattoo-in-albuquerque.mp3"
+    "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/tattoo-in-albuquerque-67b47e.m3u8"
   },
   {
     "title": "The Only Gift I Need",

@@ -100,7 +100,7 @@
           <span>Hit play. No ads. Just music.</span>
         </span>
       </button>
-      <audio id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/howls-music/DROWN%20ME%20IN%20SLOBBERY%20KISSES%20%28UNLEASHED%20album%20v2%29.mp3"></audio>
+      <audio controlslist="nodownload" id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/drown-me-in-slobbery-kisses-unleashed-album-v2-636c8e.m3u8"></audio>
     </div>
   </section>
 
@@ -403,7 +403,7 @@ if (localStorage.getItem('react-' + songSlug + '-fire')) { var b = document.quer
 </script>
 <script src="/js/play-tracker.js" defer></script>
 <script src="/js/song-toast.js" defer></script>
-<script src="/js/hm-core.js" defer></script>
+<script src="/js/hm-core.js?v=listen1" defer></script>
 <script src="/js/hm-video.js" defer></script>
 </body>
 </html>

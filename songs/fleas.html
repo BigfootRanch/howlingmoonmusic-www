@@ -100,7 +100,7 @@
           <span>Hit play. No ads. Just music.</span>
         </span>
       </button>
-      <audio id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/howls-music/FLEAS%20%28UNLEASHED%20mix%29.mp3"></audio>
+      <audio controlslist="nodownload" id="songAudio" preload="none" src="https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/fleas-unleashed-mix-5ab55c.m3u8"></audio>
     </div>
   </section>
 
@@ -377,6 +377,6 @@ if (localStorage.getItem('react-' + songSlug + '-fire')) { var b = document.quer
 </script>
 <script src="/js/play-tracker.js" defer></script>
 <script src="/js/song-toast.js" defer></script>
-<script src="/js/hm-core.js" defer></script>
+<script src="/js/hm-core.js?v=listen1" defer></script>
 </body>
 </html>

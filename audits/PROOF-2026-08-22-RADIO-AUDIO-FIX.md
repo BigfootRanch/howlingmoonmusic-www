@@ -72,7 +72,7 @@ block — identical count on the unpatched file (negative control).
 
 **Real hand-click, desktop 1440×900:**
 ```json
-{"src":"https://vwedcmdtsvktbirlgvdb.supabase.co/storage/v1/object/public/howls-music/v55/COCONUT-KISSES/10-BOOTY-BOOM-BOOM.mp3",
+{"src":"https://pxcxtnabyydhbfbholvh.supabase.co/functions/v1/listen/10-booty-boom-boom-875e6f.m3u8",
  "paused":false,"currentTime":10.3,"duration":229.7,"readyState":4,"errorCode":null,"label":"Now Playing"}
 ```
 Then 4 consecutive Next clicks — Cotton Candy, NEVER LET GO, Barefoot Beach
