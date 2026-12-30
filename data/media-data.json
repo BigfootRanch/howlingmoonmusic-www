@@ -22,29 +22,9 @@
     "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/barefoot-beach-beauty.mp3"
   },
   {
-    "title": "Beast Mode JT",
-    "slug": "beast-mode-jt",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-valentina-generic.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "Bigfoot Lives Here",
     "slug": "bigfoot-lives-here",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-double-exposure-desert-1.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
-    "title": "Bloodline Survives",
-    "slug": "bloodline-survives",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-piano-portrait-smoky.jpg",
     "youtube_video_url": null,
     "youtube_shorts_urls": [],
     "has_video": false,
@@ -71,16 +51,6 @@
     "photo_urls": [],
     "media_notes": null,
     "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/breathe.mp3"
-  },
-  {
-    "title": "Can't Cure Stupid",
-    "slug": "cant-cure-stupid",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-double-exposure-desert-2.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
   },
   {
     "title": "Choke on the Wine",
@@ -120,16 +90,6 @@
     "has_video": true,
     "photo_urls": [],
     "media_notes": "TikTok @thedogmothermusic: 38.7K + 35.8K + 137 views (multiple)"
-  },
-  {
-    "title": "Coastal Candy",
-    "slug": "coastal-candy",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/beach-generic-03.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
   },
   {
     "title": "Coconut Kiss",
@@ -234,26 +194,6 @@
     "has_video": true,
     "photo_urls": [],
     "media_notes": "TikTok @thedogmothermusic: 45.7K + 145 + 110 views (multiple)"
-  },
-  {
-    "title": "Don't Settle",
-    "slug": "dont-settle",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-bw-beret-tiktok.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": "TikTok @thedogmothermusic: 362 views (POV: not staying silent)"
-  },
-  {
-    "title": "Don't Start",
-    "slug": "dont-start",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-valentina-generic.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
   },
   {
     "title": "Down Under",
@@ -709,16 +649,6 @@
     "audio_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/previews/audio/mi-hogar.mp3"
   },
   {
-    "title": "Mosaic",
-    "slug": "mosaic",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-bw-stone-wall-necklace.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "My Bed Ain't Mine",
     "slug": "my-bed-aint-mine",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-hat-under-trees.jpg",
@@ -954,29 +884,9 @@
     "media_notes": "Official video shared with Keep Pushing Me. BANNED from TikTok & YouTube."
   },
   {
-    "title": "Shoreline Sugar",
-    "slug": "shoreline-sugar",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/beach-generic-12.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
     "title": "Shove It",
     "slug": "shove-it",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-double-exposure-desert-2.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
-    "title": "Silence",
-    "slug": "silence",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-guitar-coast-dog.jpg",
     "youtube_video_url": null,
     "youtube_shorts_urls": [],
     "has_video": false,
@@ -1022,16 +932,6 @@
     "has_video": false,
     "photo_urls": [],
     "media_notes": "TikTok @thedogmothermusic: 127 + 112 views (Smoke Me Slow)"
-  },
-  {
-    "title": "Smoke Me Slow",
-    "slug": "smoke-me-slow",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-double-exposure-desert-1.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
   },
   {
     "title": "Smoky Mountain Snow",
@@ -1293,16 +1193,6 @@
     "title": "You Can't",
     "slug": "you-cant",
     "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-piano-portrait-smoky.jpg",
-    "youtube_video_url": null,
-    "youtube_shorts_urls": [],
-    "has_video": false,
-    "photo_urls": [],
-    "media_notes": null
-  },
-  {
-    "title": "Zero Fucks",
-    "slug": "zero-fucks",
-    "artwork_url": "https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/artwork/artist-cowboy-hat-red-lips.jpg",
     "youtube_video_url": null,
     "youtube_shorts_urls": [],
     "has_video": false,
