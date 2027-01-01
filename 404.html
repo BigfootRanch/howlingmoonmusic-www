@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Howling Moon Music</title>
+  <meta property="og:title" content="Howling Moon Music">
+  <meta property="og:description" content="Music by The DogMother.">
+  <meta property="og:image" content="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/branding/howling-moon-logo.png">
+  <link rel="icon" href="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/branding/howling-moon-logo.png">
+  <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b0b14;color:#f4efe6;font:18px/1.5 Georgia,serif;text-align:center;padding:24px;box-sizing:border-box}img{width:120px}a{color:#f4efe6;display:inline-block;padding:12px 8px}[hidden]{display:none}</style>
+</head>
+<body>
+<main>
+  <img src="https://pxcxtnabyydhbfbholvh.supabase.co/storage/v1/object/public/branding/howling-moon-logo.png" alt="Howling Moon Music">
+  <p id="wait" role="status" hidden>Opening your song…</p>
+  <div id="none"><h1>That page isn’t here.</h1><p><a href="/">Howling Moon Music home</a> <a href="/music.html">All the music</a></p></div>
+</main>
+<script>
+// A short link such as howlingmoonmusic.com/wildflower-ab12: look the name up and open the page it stands for.
+(function () {
+  var m = /^\/([a-z0-9-]{1,40})\/?$/i.exec(location.pathname); if (!m) return;
+  var wait = document.getElementById('wait'), none = document.getElementById('none'), late;
+  function show(found) { wait.hidden = !found; none.hidden = found; }
+  show(true); late = setTimeout(function () { show(false); }, 8000);
+  fetch('https://command-plane-production.up.railway.app/api/short/resolve?d=howlingmoonmusic.com&n=' + m[1].toLowerCase())
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      if (j && j.found && /^https:\/\/howlingmoonmusic\.com\//.test(j.url)) { location.replace(j.url); return; }
+      clearTimeout(late); show(false);
+    }).catch(function () { clearTimeout(late); show(false); });
+})();
+</script>
+</body>
+</html>
