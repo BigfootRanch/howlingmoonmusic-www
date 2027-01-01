@@ -136,7 +136,7 @@
   window.addEventListener('scroll', function(){ try{ var p=Math.round((window.scrollY/((document.body.scrollHeight-window.innerHeight)||1))*100); if(p>maxScroll){ maxScroll=p; if(p===25||p===50||p===75||p>=95) push('scroll',{pct:p}); } }catch(e){} });
   window.addEventListener('pagehide', function(){ push('exit',{ scroll_pct:maxScroll, secs:Math.round((Date.now()-(parseInt((function(){try{return sessionStorage.getItem(START_KEY);}catch(e){return 0;}})(),10)||Date.now()))/1000) }); flush(true); });
 
-  function boot(){ setTimeout(function(){ sendVisit(); push('view',{ title:document.title }); }, 250); }
+  function boot(){ setTimeout(function(){ sendVisit(); push('view',{ title:document.title }); flush(true); /* at once: this message carries the visitor ID */ }, 250); }
   if(document.readyState==='complete') boot();
   else window.addEventListener('load', boot);
 })();
